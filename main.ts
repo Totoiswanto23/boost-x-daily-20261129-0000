@@ -1,6 +1,6 @@
 // Boost X entry (29 Nov 2026): 4 quote posts by @Alesazalinarafa, each quoting a
 // different @makefunai pool post, each carrying @makefunai and the play code
-// makefun-melon-gumdrop-spatula. This program validates POSTS.json (1-4 post
+// makefun-atlas-cone-cardinal. This program validates POSTS.json (1-4 post
 // addresses, all https://x.com/<handle>/status/<id>) and copies it to
 // /output/POSTS.json, where the gate reads it. That is all the program does.
 //
